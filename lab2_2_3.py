@@ -52,7 +52,7 @@ unique_ips = set(list_ips)
 sort_list = sorted(unique_ips)
 gg = 1
 print (f"top 5 IPs:")
-with open('failed_counts.txt', 'w') as f:
+with open('failed_counts.txt', 'w') as f: 
     for x , y in top_attack:
         print (f"{gg}.{x} - {y}")
         line = (f"{gg}.{x} - {y}\n")
